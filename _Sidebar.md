@@ -1,7 +1,7 @@
 # Table of contents
 
-* [Home](home)
+* [Home](Home)
 
 ## Examples
 
-* [Fibonacci](fibonacci)
+* [Fibonacci](Fibonacci)
